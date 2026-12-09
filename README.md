@@ -75,4 +75,6 @@ Columns: name, age, city
 - Add error handling and a dead-letter queue for failed events.
 - Define the infrastructure as code (AWS SAM or Terraform).
 
+## Screenshots
 
+Add your screenshots to a `docs/` folder and link them here: the trigger diagram, the IAM policy, the `uploads/` and `processed/` folders, and the CloudWatch logs.
